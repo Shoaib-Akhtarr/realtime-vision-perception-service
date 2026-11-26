@@ -1,0 +1,37 @@
+{
+  "model": "PyTorch PerceptionCNN (3-layer Conv2d + BatchNorm + GAP)",
+  "classes": [
+    "person",
+    "vehicle",
+    "bicycle",
+    "traffic_sign",
+    "obstacle"
+  ],
+  "train_samples": 640,
+  "val_samples": 160,
+  "epochs": 20,
+  "val_accuracy": 1.0,
+  "loss_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5652
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0004
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0006
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0001
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.0001
+    }
+  ],
+  "artifact_path": "artifacts/perception_cnn.pt"
+}

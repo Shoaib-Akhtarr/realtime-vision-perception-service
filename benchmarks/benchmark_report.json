@@ -1,0 +1,38 @@
+{
+  "model": "PyTorch PerceptionCNN (3-layer Conv2d + BatchNorm + GAP)",
+  "val_accuracy": 1.0,
+  "avg_cpu_inference_ms": 9.614,
+  "estimated_cpu_fps": 104.0,
+  "sample_detections": [
+    {
+      "class_name": "vehicle",
+      "confidence": 1.0,
+      "bbox": [
+        480,
+        432,
+        864,
+        702
+      ],
+      "spatial_coordinates": {
+        "x": 12.4,
+        "y": -1.2,
+        "z": 24.5
+      }
+    },
+    {
+      "class_name": "person",
+      "confidence": 1.0,
+      "bbox": [
+        1152,
+        486,
+        1305,
+        810
+      ],
+      "spatial_coordinates": {
+        "x": 4.1,
+        "y": 0.8,
+        "z": 11.2
+      }
+    }
+  ]
+}
